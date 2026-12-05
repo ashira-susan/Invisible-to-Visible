@@ -4,6 +4,12 @@
   "version": "0.4.0",
   "description": "Makes the invisible visible: see which sites you visit and which tracking companies they contact. Summaries stay on your own computer.",
   "minimum_chrome_version": "119",
+  "icons": {
+    "16": "icons/icon_16px.png",
+    "32": "icons/icon_32px.png",
+    "48": "icons/icon_48px.png",
+    "128": "icons/icon_128px.png"
+  },
   "permissions": ["storage", "webNavigation", "alarms", "scripting"],
   "optional_permissions": ["webRequest"],
   "host_permissions": ["http://127.0.0.1:8000/*"],
@@ -14,6 +20,11 @@
   },
   "action": {
     "default_title": "Invisible to Visible",
-    "default_popup": "popup/popup.html"
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon_16px.png",
+      "32": "icons/icon_32px.png",
+      "48": "icons/icon_48px.png"
+    }
   }
 }
